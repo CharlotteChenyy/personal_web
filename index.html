@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yuhan (Charlotte) Chen | Personal Website</title>
+    <meta
+      name="description"
+      content="Personal website for Yuhan (Charlotte) Chen, featuring research experience, education, selected projects, honors, and contact information."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Go to top">YC</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="top">
+          <div class="hero__copy">
+            <p class="eyebrow">
+              Machine Intelligence &bull; Computer Vision &bull; Large Language Models
+            </p>
+            <h1>Yuhan (Charlotte) Chen</h1>
+            <p class="hero__status">
+              Open to research collaborations and 2026 Summer internship opportunities!
+            </p>
+            <p class="hero__lede" id="about">
+              I'm a student completing an MSc in Computer
+              Science at ETH Zurich. My current work focuses on computer vision, with a strong interest in large language models.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--ghost" href="#projects">View Selected Work</a>
+            </div>
+
+            <ul class="hero__meta">
+              <li><span>Email</span> <a href="mailto:chenyuh@student.ethz.ch">chenyuh@student.ethz.ch</a></li>
+              <li><span>Based In</span> Zurich, Switzerland and Toronto, Canada</li>
+            </ul>
+          </div>
+
+          <aside class="hero__card">
+            <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Yuhan Charlotte Chen" />
+
+            <div class="fact-grid">
+              <article class="fact-card">
+                <p class="fact-card__label">Current Program</p>
+                <p class="fact-card__value">ETH Zurich MSc</p>
+                <p class="fact-card__detail">Machine Intelligence Major,<br />Data Management Minor</p>
+              </article>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section-grid section-grid--primary">
+          <section class="panel panel--wide" id="education">
+            <div class="panel__header">
+              <p class="eyebrow">Education</p>
+              <h2>Strong theory, applied research, and mathematically grounded training.</h2>
+            </div>
+
+            <div class="timeline">
+              <article class="timeline__item">
+                <div class="timeline__meta">
+                  <p class="timeline__place">ETH Zurich</p>
+                  <p class="timeline__date">Sep. 2025 - Jul. 2027 (Expected)</p>
+                </div>
+                <div class="timeline__content">
+                  <h3>Computer Science MSc</h3>
+                  <p>Machine Intelligence Major with a Data Management Minor in Zurich, Switzerland.</p>
+                  <p class="timeline__detail">
+                    Relevant coursework: Natural Language Processing, Deep Learning, Probabilistic
+                    Artificial Intelligence.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline__item">
+                <div class="timeline__meta">
+                  <p class="timeline__place">University of Toronto</p>
+                  <p class="timeline__date">Sep. 2021 - Jun. 2025</p>
+                </div>
+                <div class="timeline__content">
+                  <h3>Honours BSc with High Distinction</h3>
+                  <p>Computer Science Specialist with a Mathematics Minor in Toronto, Canada.</p>
+                  <p class="timeline__detail">
+                    Relevant coursework: Computer Vision, Computer Graphics, Artificial Intelligence,
+                    Algorithm Design, Linear Algebra, Probability, Statistics, and Numerical Methods.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel__header">
+              <p class="eyebrow">Research Focus</p>
+              <h2>Current interests</h2>
+            </div>
+            <ul class="pill-list">
+              <li>Large Language Models</li>
+              <li>Computer Vision</li>
+              <li>Reinforcement Learning</li>
+              <li>World Models</li>
+              <li>Diffusion Models</li>
+            </ul>
+          </section>
+        </section>
+
+        <section class="panel" id="projects">
+          <div class="panel__header">
+            <p class="eyebrow">Selected Work</p>
+            <h2>Research and project work across embodied intelligence, type systems, and generative models.</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <p class="project-card__date">Oct. 2025 - Present</p>
+              <h3>FTNet-WM</h3>
+              <p class="project-card__role">
+                Core Contributor &bull; CoRL 2026 submission in preparation
+              </p>
+              <p>
+                Built a self-supervised frontier detection pipeline using camera-controlled video
+                diffusion rollouts, occlusion-gated epistemic uncertainty, and trajectory
+                aggregation for exploration planning.
+              </p>
+              <p class="project-card__impact">
+                Improved HM3D exploration over a supervised baseline: success from 80% to 92% and
+                Vox@100 from 76.0 to 84.4.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <p class="project-card__date">Oct. 2024 - Feb. 2025</p>
+              <h3>Undergraduate Researcher</h3>
+              <p class="project-card__role">
+                University of Toronto &bull; Advised by Prof. Ningning Xie
+              </p>
+              <p>
+                Formalized level-based type inference and encoded a level-indexed bidirectional
+                typing specification in Ott, covering let-generalization and higher-rank
+                polymorphism with skolem-escape control.
+              </p>
+              <p class="project-card__impact">
+                Delivered Coq-validated proofs and a Koka compiler implementation with 2.9x to
+                3.7x faster generalization on stress benchmarks.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <p class="project-card__date">Mar. 2024 - Jun. 2024</p>
+              <h3>Diffusion Model Memorization</h3>
+              <p class="project-card__role">Project Contributor</p>
+              <p>
+                Designed a prompt-level memorization metric for Stable Diffusion based on
+                text-conditional noise prediction under classifier-free guidance, then developed
+                inference-time and training-time mitigation strategies.
+              </p>
+              <p class="project-card__impact">
+                Improved first-step detection AUC by 2.6 points and achieved 195x faster runtime
+                than density-based baselines.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <p class="project-card__date">Feb. 2024 - May. 2024</p>
+              <h3>Dreamitator</h3>
+              <p class="project-card__role">
+                Core Contributor &bull; Model-Based Reinforcement Learning
+              </p>
+              <p>
+                Designed Dreamitator by adding a self-imitation action head to Dreamer v1 to
+                regularize the recurrent state-space model and strengthen learned dynamics.
+              </p>
+              <p class="project-card__impact">
+                Improved task return by about 16% on average and reduced
+                long-horizon prediction MSE by about 13%, yielding more accurate reconstruction
+                and transition modeling.
+              </p>
+              <a
+                class="project-card__link"
+                href="https://github.com/CharlotteChenyy/csc413-project"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View repository</a
+              >
+            </article>
+          </div>
+        </section>
+
+        <section class="section-grid section-grid--secondary">
+          <section class="panel">
+            <div class="panel__header">
+              <p class="eyebrow">Honors</p>
+              <h2>Awards and recognition</h2>
+            </div>
+            <ul class="detail-list">
+              <li>Dean's List Scholar, University of Toronto Faculty of Arts & Science</li>
+              <li>Innis College Exceptional Achievement Award (2024)</li>
+              <li>Innis College Anniversary Scholarship (2023)</li>
+              <li>University of Toronto Future Leaders Admission Scholarship (2021)</li>
+            </ul>
+          </section>
+
+          <section class="panel" id="skills">
+            <div class="panel__header">
+              <p class="eyebrow">Skills</p>
+              <h2>Technical stack</h2>
+            </div>
+            <div class="skill-groups">
+              <div>
+                <h3>Programming Languages</h3>
+                <p>Python, C/C++, Java, R, MATLAB, SQL, Racket, Haskell, Gallina, MIPS Assembly</p>
+              </div>
+              <div>
+                <h3>ML and Research</h3>
+                <p>PyTorch, TensorFlow, scikit-learn, NumPy, Matplotlib, Coq, Ott</p>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <p>Docker, LaTeX, Git, Linux, Vim, ChatGPT</p>
+              </div>
+              <div>
+                <h3>Creative</h3>
+                <p>Stable Diffusion, Adobe Photoshop, Blender, DaVinci Resolve, FL Studio, Procreate</p>
+              </div>
+              <div>
+                <h3>Languages Spoken</h3>
+                <p>English (fluent), Chinese (native speaker)</p>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
